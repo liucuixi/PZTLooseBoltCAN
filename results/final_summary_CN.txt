@@ -1,0 +1,26 @@
+【结论】
+最终采用 nonlinear_polynomial_quadratic_dominant_eta2_8 工况作为非线性导波 demo。远端传感器结果显示，非线性弹簧连接可以在远端响应中产生可观测的 harmonic enhancement：node 10086 ux 对 2f0 增强明显，node 10081 uy 对 3f0 增强明显。
+
+【模型设置】
+二维铝板 OpenRadioss demo，保持原几何尺寸、网格、材料、边界条件、激励位置和传感器位置不变。比较工况为 healthy_linear、loose_bolt_linear_stiffness_drop、nonlinear_polynomial_quadratic_dominant_eta2_8。后处理使用 raw signed displacement，去均值后，对 exact last 50 cycles 做 FFT/projection。
+
+【关键参数】
+f0 = 110 kHz
+d0 = 1e-4 mm
+eta2 = 8.0
+eta3 = 0.5
+
+【关键结果】
+node 10086 ux 的 Delta_R2_dB = 27.98 dB
+node 10086 ux 的 Delta_R3_dB = 13.85 dB
+node 10081 uy 的 Delta_R2_dB = 6.22 dB
+node 10081 uy 的 Delta_R3_dB = 13.35 dB
+
+【物理解释】
+相对于 linear stiffness-drop 基准，非线性弹簧连接在远端传感器中产生了明显的二次和三次谐波增强。node 10086 ux 更适合展示 2f0 增强；node 10081 uy 更适合展示 3f0 增强。
+
+【局限性】
+这是二维简化铝板和 tabulated nonlinear spring demo，不是真实螺栓接触高保真模型。当前结果适合作为 contact acoustic nonlinearity 的数值演示，不应表述为完整真实螺栓松动高保真预测。
+
+【下一步】
+后续可加入更真实的螺栓/垫片/接触面几何、预紧力、摩擦接触和多 PZT 阵列，再进一步做定位或成像算法。

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local OpenRadioss runtime outputs
+PZTLooseBoltCAN_workdir/
+staged_runs/
+staged_results/
+runs/
+results/tmp/
+*.out
+*.rst
+*.h3d
+*.anim
+*.T01
+*.T01.csv
+*.sta
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Secrets/local config
+.env
+*.key
+*.pem
+*token*
+*password*
