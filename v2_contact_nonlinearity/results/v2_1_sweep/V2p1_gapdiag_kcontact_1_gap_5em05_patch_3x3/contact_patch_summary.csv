@@ -1,0 +1,2 @@
+max_of_max_penetration,mean_of_max_penetration,max_contact_force,mean_contact_duty_force,mean_contact_duty_penetration,mean_contact_duty_reverse_penetration,min_contact_duty_force,max_contact_duty_force,min_contact_duty_penetration,max_contact_duty_penetration,contact_force_nearly_zero
+-4.926567033395176e-05,-4.9585820375345287e-05,5.637783262763961e-10,1.0,0.0,1.0,1.0,1.0,0.0,0.0,False

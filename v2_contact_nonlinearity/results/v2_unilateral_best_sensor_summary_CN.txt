@@ -1,0 +1,25 @@
+【结论】
+未找到同一个远端 sensor/component 同时满足 Delta_R2_dB > 10 dB 和 Delta_R3_dB > 10 dB。
+
+【best R2 sensor】
+node = 10081
+component = ux
+Delta_R2_dB = -3.631735 dB
+Delta_R3_dB = -14.114692 dB
+
+【best R3 sensor】
+node = 10086
+component = ux
+Delta_R2_dB = -4.379174 dB
+Delta_R3_dB = -13.801530 dB
+
+【best combined sensor】
+node = 10086
+component = ux
+Delta_R2_dB = -4.379174 dB
+Delta_R3_dB = -13.801530 dB
+score = -13.801530 dB
+
+【是否存在同一个远端 sensor/component 同时满足】
+Delta_R2_dB > 10 dB: No
+Delta_R3_dB > 10 dB: No

@@ -1,0 +1,21 @@
+【结论】
+未找到满足标准的远端 2f0 增强点。
+
+【为什么只看二次谐波】
+loose bolt / breathing contact 属于非对称接触非线性，二次谐波是合理主指标；三次谐波在本 V2 中只作为辅助输出，不作为通过标准。
+
+【最佳远端传感器】
+node = 10081
+component = ux
+Delta_R2_dB = -3.631735 dB
+R2_dB = -105.339235 dB
+Delta_R3_dB = -14.114692 dB
+R3_dB = -120.224947 dB
+steady_error = 0.000681968
+
+【是否通过】
+标准：Delta_R2_dB > 10 dB 且 steady_error < 1e-2
+结果：No
+
+【局限性】
+这是二维简化铝板 + unilateral contact spring demo，不是真实三维螺栓预紧-摩擦-接触高保真模型。

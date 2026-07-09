@@ -1,0 +1,23 @@
+【gap/preload sweep 结论】
+已完成的 gap diagnosis cases 已汇总到 gap_sweep_summary.csv。
+
+【当前最佳 gap case】
+case_id = V2p1_gapdiag_kcontact_1_gap_0p001_patch_3x3
+gap = 0.001 mm
+best_remote_node = 10086
+best_remote_component = ux
+R2_dB = -97.412483 dB
+Delta_R2_dB = 5.058772 dB
+steady_error = 0.00403513
+pass_or_not = No
+mean_duty_force = 1.0
+mean_duty_penetration = 0.0
+max_penetration = -0.0009992656642671
+max_contact_force = 2.779818402615945e-11
+diagnosis_comment = penetration duty is near zero but reverse penetration is near one; check contact sign convention
+
+【阶段判断】
+Increasing k_contact_total from 0.5 to 5 did not improve the remote second-harmonic indicator.
+The previous penetration-based contact duty cycle remained zero in all priority stiffness cases.
+Therefore, the current bottleneck is not contact stiffness magnitude but contact activation.
+The next step is to tune gap/preload and verify the contact sign convention.

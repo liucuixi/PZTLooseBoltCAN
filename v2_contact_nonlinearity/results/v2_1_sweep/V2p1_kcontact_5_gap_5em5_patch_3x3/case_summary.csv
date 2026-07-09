@@ -1,0 +1,2 @@
+case_id,patch_nx,patch_ny,N_pairs,k_open_total,k_contact_total,k_open_i,k_contact_i,gap,eps,comments,best_remote_node,best_remote_component,R2_dB,Delta_R2_dB,steady_error,pass_or_not,mean_contact_duty_cycle,min_contact_duty_cycle,max_contact_duty_cycle,max_contact_force
+V2p1_kcontact_5_gap_5em5_patch_3x3,3,3,9,0.005,5.0,0.0005555555555555556,0.5555555555555556,5e-05,1e-06,Sweep A: k_contact_total,10086,ux,-97.68963860222104,4.781616488750387,0.0040349629422819526,No,0.0,0.0,0.0,3.2268525569643354e-09

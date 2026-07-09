@@ -1,0 +1,26 @@
+【结论】
+V2.1 未找到满足标准的远端 2f0 增强点。
+
+【是否真的跑了新 OpenRadioss 仿真】
+是。新工况 v2_1_distributed_unilateral_contact_patch 已运行，run root = U21DIST。
+
+【distributed contact patch 设置】
+contact patch node pair 数 = 9
+每根 spring 使用同一个 smooth unilateral/breathing contact law。
+k_open_total = 0.005，k_contact_total = 0.5，按 9 根 spring 平均缩放。
+gap = 5e-5 mm，eps = 1e-6 mm。
+
+【最佳远端 2f0 传感器】
+node = 10086
+component = ux
+R2_dB = -97.426256 dB
+Delta_R2_dB = 5.044999 dB
+steady_error = 0.00403454
+
+【是否通过】
+标准：Delta_R2_dB > 10 dB 且 steady_error < 1e-2
+结果：No
+
+【如果失败，说明是否仍然是源处有 2f0 但远端不可观测】
+已生成分布式 contact patch，node pair 数 = 9。
+当前最佳远端 Delta_R2_dB 仍未超过 10 dB，说明在已导出的远端传感器中二次谐波仍不可作为通过结果。

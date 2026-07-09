@@ -20,8 +20,15 @@ results/tmp/
 *.anim
 *.T01
 *.T01.csv
+*T01
+*T01.csv
 *.sta
 *.log
+engine_win64.exe
+starter_win64.exe
+v2_contact_nonlinearity/decks/**/engine_win64.exe
+v2_contact_nonlinearity/decks/**/starter_win64.exe
+v2_contact_nonlinearity/results/**/contact_spring_histories_last50cycles.csv
 
 # OS/editor files
 .DS_Store
