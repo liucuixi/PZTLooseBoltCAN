@@ -1,0 +1,5 @@
+﻿"case_id","k_contact_total","k_contact_i","gap","patch_size","best_remote_node","best_remote_component","R2_dB","Delta_R2_dB","steady_error","pass_or_not","mean_contact_duty_cycle","min_contact_duty_cycle","max_contact_duty_cycle","max_contact_force"
+"baseline_v2_1_existing","0,5","0,0555555556","5E-05","3x3","10086","ux","-97,426256","5,044999","0,00403454","No","NA","NA","NA","NA"
+"V2p1_kcontact_1_gap_5em5_patch_3x3","1","0,111111111111111","5E-05","3x3","10086","ux","-97,407039894653","5,06421519631846","0,00403526081699046","No","0","0","0","9,71739251858751E-10"
+"V2p1_kcontact_2_gap_5em5_patch_3x3","2","0,222222222222222","5E-05","3x3","10086","ux","-98,5923467601881","3,8789083307833","0,00403483934797867","No","0","0","0","1,53550600937326E-09"
+"V2p1_kcontact_5_gap_5em5_patch_3x3","5","0,555555555555556","5E-05","3x3","10086","ux","-97,689638602221","4,78161648875039","0,00403496294228195","No","0","0","0","3,22685255696434E-09"

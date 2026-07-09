@@ -120,6 +120,26 @@ Interpretation:
 
 This is a 2D simplified aluminum-plate and tabulated nonlinear spring demo. It is not a high-fidelity real loose-bolt contact model. It is intended as a runnable finite-element demonstration of contact-acoustic-nonlinearity-style harmonic generation.
 
+## V2 Contact Nonlinearity
+
+V2 work is under:
+
+```text
+v2_contact_nonlinearity/
+```
+
+It adds a unilateral/breathing contact demo:
+
+```text
+nonlinear_unilateral_contact_v2
+```
+
+See:
+
+```text
+v2_contact_nonlinearity/README_V2.md
+```
+
 ## Manual Git Commands
 
 Do not run `git push` until you have reviewed the files.

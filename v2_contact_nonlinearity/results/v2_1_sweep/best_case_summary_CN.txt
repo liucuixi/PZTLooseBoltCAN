@@ -1,0 +1,12 @@
+【best case】
+case_id = V2p1_gapdiag_kcontact_1_gap_m5em05_patch_3x3
+best_remote_node = 10086
+best_remote_component = ux
+R2_dB = -97.401020 dB
+Delta_R2_dB = 5.070236 dB
+steady_error = 0.00403809
+pass_or_not = No
+mean_contact_duty_cycle = 1
+
+【判断】
+当前已完成 case 中还没有达到 Delta_R2_dB > 10 dB 且 steady_error < 1e-2。

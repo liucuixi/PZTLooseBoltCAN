@@ -1,0 +1,31 @@
+【是否真的跑了 V2 新仿真】
+是。新工况 nonlinear_unilateral_contact_v2 已运行，OpenRadioss run root = U110V2，结果来自本次新生成的 U110V2T01.csv。
+
+【V2 deck 文件路径】
+C:\Users\P323252\Documents\Codex\2026-07-03\i-want-you-to-create-a\clean_repo\v2_contact_nonlinearity\decks\nonlinear_unilateral_contact_v2\U110V2_0000.rad
+
+【V2 接触模型参数】
+f0 = 110 kHz
+k_open = 0.005
+k_contact = 0.5
+gap = 5e-05 mm
+eps = 1e-06 mm
+duration = 500 cycles
+discard = 450 cycles
+analysis = exact last 50 cycles
+signal = raw signed displacement, mean removed before FFT/projection
+
+【node 10086 ux 的 Delta_R2_dB 和 Delta_R3_dB】
+R2_dB = -106.850429 dB
+R3_dB = -119.988822 dB
+Delta_R2_dB = -4.379174 dB
+Delta_R3_dB = -13.801530 dB
+
+【node 10081 uy 的 Delta_R2_dB 和 Delta_R3_dB】
+R2_dB = -107.654134 dB
+R3_dB = -121.147716 dB
+Delta_R2_dB = -15.780236 dB
+Delta_R3_dB = -22.625650 dB
+
+【是否同一个远端 sensor/component 同时满足 Delta_R2_dB > 10 dB 和 Delta_R3_dB > 10 dB】
+No

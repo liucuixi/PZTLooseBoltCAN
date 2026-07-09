@@ -1,0 +1,23 @@
+【接触激活诊断】
+d_max = 0.01289335524 mm
+d_min = -0.01284740705 mm
+gap = 5e-05 mm
+eps = 1e-06 mm
+max(d-gap) = 0.01284335524 mm
+min(d-gap) = -0.01289740705 mm
+compression_max = 0.01284335526 mm
+compression_mean = 0.00405701563 mm
+contact_active_ratio = 50.000000 %
+F_contact_max = 0.006486144408
+F_linear_open_max = 6.446677622e-05
+F_contact_ratio = 100.612203
+
+【谐波诊断】
+d(t): R2_dB = -99.996348 dB, R3_dB = -86.830111 dB
+compression(t): R2_dB = -7.417694 dB, R3_dB = -58.833571 dB
+F_contact(t): R2_dB = -7.590238 dB, R3_dB = -59.011753 dB
+node10086 ux(t): R2_dB = -106.850429 dB, R3_dB = -119.988822 dB
+node10081 uy(t): R2_dB = -107.654134 dB, R3_dB = -121.147716 dB
+
+【判断】
+F_contact(t) 有谐波，但远端传感器没有，主要是传播/观测问题。
